@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Beleza | Contacto e marcação</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="logo" href="index.html">Bella <span>Beleza</span></a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="contacto.html">Contacto e marcação</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="secao">
+        <section class="cabecalho-pagina">
+            <p class="etiqueta">Estamos à sua disposição</p>
+            <h1>Contacto e marcação</h1>
+            <p>Preencha os campos para solicitar o seu atendimento.</p>
+        </section>
+        <section class="duas-colunas contacto">
+            <div class="painel-contacto">
+                <h2>Contactos</h2>
+                <p><strong>Telefone do salão:</strong> +258 84 000 0000</p>
+                <p><strong>Email:</strong> contacto@bellabeleza.co.mz</p>
+                <p><strong>Horário:</strong> Segunda a sábado, das 09h às 17h.</p>
+                <h2>Contactar profissionais</h2>
+                <p>Ana: +258 84 111 1111</p>
+                <p>Celina: +258 86 222 2222</p>
+                <p>Rosa: +258 87 333 3333</p>
+                <p class="nota">Contactos ilustrativos. Actualize antes de apresentar.</p>
+            </div>
+            <form id="formularioContacto" class="formulario" novalidate action="contacto.html" method="get" target="envio">
+                <h2>Solicitar marcação</h2>
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="O seu nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+
+                <label for="telefone">Telefone (9 dígitos):</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="841234567" maxlength="9" required>
+
+                <label for="servico">Serviço pretendido:</label>
+                <select id="servico" name="servico" required>
+                    <option value="">Seleccione o serviço</option>
+                    <option value="Corte de cabelo">Corte de cabelo</option>
+                    <option value="Penteado">Penteado</option>
+                    <option value="Manicure">Manicure</option>
+                    <option value="Pedicure">Pedicure</option>
+                    <option value="Limpeza facial">Limpeza facial</option>
+                </select>
+
+                <label for="local">Local de atendimento:</label>
+                <select id="local" name="local" required>
+                    <option value="">Seleccione</option>
+                    <option value="No salão">No salão</option>
+                    <option value="Ao domicílio">Ao domicílio</option>
+                </select>
+
+                <label for="data">Data pretendida:</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="hora">Hora pretendida:</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <label for="endereco">Endereço (obrigatório ao domicílio):</label>
+                <input type="text" id="endereco" name="endereco" placeholder="Bairro, rua e referência">
+
+                <label for="mensagem">Observações:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva uma observação"></textarea>
+
+                <button class="botao" type="submit">Enviar pedido</button>
+                <p id="respostaFormulario" class="mensagem" aria-live="polite"></p>
+                <iframe name="envio" title="Destino do formulário" class="quadro-oculto"></iframe>
+            </form>
+        </section>
+    </main>
+    <footer class="rodape">
+        <p>&copy; 2026 Bella Beleza | Cuidamos da sua beleza.</p>
+        <p>Projecto académico de Programação e Design Web.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
