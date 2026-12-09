@@ -95,7 +95,7 @@ if (formulario) {
 
         if (nome === "") {
             erro = "Introduza o seu nome.";
-        }  else if (telefone.length !== 9 || isNaN(Number(telefone)))  {
+        }   else if (!/^\d{9}$/.test(telefone))   {
             erro = "Introduza um email válido.";
         } else if (telefone.length !== 9 || isNaN(Number(telefone))) {
             erro = "O telefone deve ter exactamente 9 dígitos.";
