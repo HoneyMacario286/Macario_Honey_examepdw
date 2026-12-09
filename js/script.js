@@ -93,17 +93,18 @@ if (formulario) {
         var resposta = document.getElementById("respostaFormulario");
         var erro = "";
 
-        if (nome === "") {
-            erro = "Introduza o seu nome.";
-        }   else if (!/^\d{9}$/.test(telefone))   {
-            erro = "Introduza um email válido.";
-        } else if (telefone.length !== 9 || isNaN(Number(telefone))) {
-            erro = "O telefone deve ter exactamente 9 dígitos.";
-        } else if (servico === "" || local === "" || data === "" || hora === "") {
-            erro = "Preencha todos os campos obrigatórios.";
-        } else if (local === "Ao domicílio" && endereco === "") {
-            erro = "Indique o endereço para o atendimento ao domicílio.";
-        }
+        
+if (nome === "") {
+    erro = "Introduza o seu nome.";
+} else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    erro = "Introduza um email válido.";
+} else if (!/^\d{9}$/.test(telefone)) {
+    erro = "O telefone deve ter exactamente 9 dígitos.";
+} else if (servico === "" || local === "" || data === "" || hora === "") {
+    erro = "Preencha todos os campos obrigatórios.";
+} else if (local === "Ao domicílio" && endereco === "") {
+    erro = "Indique o endereço para o atendimento ao domicílio.";
+}
 
         /* Confirma se o mesmo profissional já tem marcação nessa data e hora. */
         if (erro === "") {
