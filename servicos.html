@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Beleza | Serviços</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="logo" href="index.html">Bella <span>Beleza</span></a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="contacto.html">Contacto e marcação</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="secao">
+        <section class="cabecalho-pagina">
+            <p class="etiqueta">Escolha o seu cuidado</p>
+            <h1>Serviços e profissionais</h1>
+            <p>Consulte os preços, os códigos e os profissionais responsáveis.</p>
+        </section>
+        <section class="tabela-area">
+            <table>
+                <thead>
+                    <tr><th>Código</th><th>Serviço</th><th>Profissional</th><th>Preço</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>SRV01</td><td>Corte de cabelo</td><td>Ana (PROF01)</td><td>500 MT</td></tr>
+                    <tr><td>SRV02</td><td>Penteado</td><td>Ana (PROF01)</td><td>800 MT</td></tr>
+                    <tr><td>SRV03</td><td>Manicure</td><td>Celina (PROF02)</td><td>350 MT</td></tr>
+                    <tr><td>SRV04</td><td>Pedicure</td><td>Celina (PROF02)</td><td>400 MT</td></tr>
+                    <tr><td>SRV05</td><td>Limpeza facial</td><td>Rosa (PROF03)</td><td>700 MT</td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="cartoes profissionais">
+            <article class="cartao">
+                <h2>Ana</h2><p>Cabeleireira · PROF01</p>
+                <p>Telefone: +258 84 111 1111</p>
+                <p>Atende serviços de cabelo.</p>
+            </article>
+            <article class="cartao">
+                <h2>Celina</h2><p>Especialista em unhas · PROF02</p>
+                <p>Telefone: +258 86 222 2222</p>
+                <p>Atende manicure e pedicure.</p>
+            </article>
+            <article class="cartao">
+                <h2>Rosa</h2><p>Esteticista · PROF03</p>
+                <p>Telefone: +258 87 333 3333</p>
+                <p>Atende limpeza facial.</p>
+            </article>
+        </section>
+        <section class="verificar-area">
+            <h2>Consultar disponibilidade</h2>
+            <p>Escolha o serviço, a data e a hora. O sistema informa se existe vaga para o profissional responsável.</p>
+            <label for="servicoVaga">Serviço:</label>
+            <select id="servicoVaga">
+                <option value="">Seleccione</option>
+                <option value="SRV01">Corte de cabelo</option>
+                <option value="SRV02">Penteado</option>
+                <option value="SRV03">Manicure</option>
+                <option value="SRV04">Pedicure</option>
+                <option value="SRV05">Limpeza facial</option>
+            </select>
+            <label for="dataVaga">Data:</label>
+            <input type="date" id="dataVaga">
+            <label for="horaVaga">Hora:</label>
+            <select id="horaVaga">
+                <option value="">Seleccione</option>
+                <option>09:00</option><option>10:00</option><option>11:00</option>
+                <option>13:00</option><option>14:00</option><option>15:00</option>
+                <option>16:00</option>
+            </select>
+            <button class="botao" id="botaoVaga" type="button">Verificar vaga</button>
+            <p id="resultadoVaga" class="mensagem"></p>
+            <a class="botao botao-claro" href="contacto.html">Fazer marcação</a>
+        </section>
+        <section class="secao-clara">
+            <h2>Atendimento ao domicílio</h2>
+            <p>Se preferir, pode solicitar o serviço em sua casa. No formulário de contacto, escolha “Ao domicílio” e indique o endereço completo.</p>
+        </section>
+    </main>
+    <footer class="rodape">
+        <p>&copy; 2026 Bella Beleza | Cuidamos da sua beleza.</p>
+        <p>Projecto académico de Programação e Design Web.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
