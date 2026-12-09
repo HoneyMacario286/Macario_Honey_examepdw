@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Beleza | Administração</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="logo" href="index.html">Bella <span>Beleza</span></a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="contacto.html">Contacto e marcação</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="secao">
+        <section class="cabecalho-pagina">
+            <p class="etiqueta">Gestão do salão</p>
+            <h1>Área do administrador</h1>
+            <p>Consulte os pedidos registados neste navegador.</p>
+        </section>
+        <section class="painel-admin">
+            <label for="senhaAdmin">Palavra-passe:</label>
+            <input type="password" id="senhaAdmin" placeholder="Palavra-passe">
+            <button class="botao" id="entrarAdmin" type="button">Entrar</button>
+            <p id="erroAdmin" class="mensagem"></p>
+        </section>
+        <section id="conteudoAdmin" class="lista-admin" hidden>
+            <h2>Pedidos de marcação</h2>
+            <p id="resumoAdmin"></p>
+            <div id="marcacoesAdmin"></div>
+        </section>
+    </main>
+    <footer class="rodape">
+        <p>&copy; 2026 Bella Beleza | Cuidamos da sua beleza.</p>
+        <p>Projecto académico de Programação e Design Web.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
