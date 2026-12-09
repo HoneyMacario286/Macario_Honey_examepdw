@@ -1,6 +1,6 @@
 # Bella Beleza — Projecto de Programação e Design Web
 
-**Estudante:** preencher com o nome completo  
+**Estudante:** Honey Macario 
 **Curso:** Licenciatura em Informática — 2.º ano  
 **Disciplina:** Programação e Design Web
 
