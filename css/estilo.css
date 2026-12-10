@@ -226,7 +226,7 @@ input, select, textarea {
     padding: 11px;
     margin-top: 5px;
     border: 1px solid #d9b8c7;
-    border-radius: 7px;
+    border-radius: 0px;
     font: inherit;
     background-color: white;
 }
